@@ -1,0 +1,752 @@
+[
+    {
+        "Title": "Dota 2",
+        "Release Date": "9 Jul, 2013",
+        "Genre": "Action, Strategy, Free To Play, Valve, Valve, Dota",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/570/Dota_2/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/capsule_sm_120.jpg?t=1757000652"
+    },
+    {
+        "Title": "PUBG: BATTLEGROUNDS",
+        "Release Date": "21 Dec, 2017",
+        "Genre": "Action, Adventure, Massively Multiplayer, Free To Play, PUBG Corporation, KRAFTON, Inc.",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/578080/PUBG_BATTLEGROUNDS/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/14f42ab797699a9c9f137fda66582d8776da4330/capsule_sm_120.jpg?t=1746590920"
+    },
+    {
+        "Title": "Path of Exile 2",
+        "Release Date": "6 Dec, 2024",
+        "Genre": "Action, Adventure, Massively Multiplayer, RPG, Early Access, Grinding Gear Games, Grinding Gear Games",
+        "Price": "฿798.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4086590f05bb12d5a5d94b0c50424ff7025a7eec/capsule_sm_120.jpg?t=1757031577"
+    },
+    {
+        "Title": "Hollow Knight: Silksong",
+        "Release Date": "4 Sep, 2025",
+        "Genre": "Action, Adventure, Indie, Team Cherry, Team Cherry, Hollow Knight",
+        "Price": "฿400.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/b73ec03fbdb9e21e3c59eb7e59966949d0c17f29/capsule_sm_120.jpg?t=1756994410"
+    },
+    {
+        "Title": "Counter-Strike 2",
+        "Release Date": "21 Aug, 2012",
+        "Genre": "Action, Free To Play, Valve, Valve",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/730/CounterStrike_2/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/capsule_sm_120.jpg?t=1749053861"
+    },
+    {
+        "Title": "NARAKA: BLADEPOINT",
+        "Release Date": "11 Aug, 2021",
+        "Genre": "Action, Adventure, Massively Multiplayer, 24 Entertainment, NetEase Games Global",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1203220/NARAKA_BLADEPOINT/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/d4f6a6aa75034f889e53276edfea60e96455fe1b/capsule_sm_120.jpg?t=1757589981"
+    },
+    {
+        "Title": "Wuthering Waves",
+        "Release Date": "28 Apr, 2025",
+        "Genre": "Action, Adventure, RPG, Free To Play, KURO GAMES, KURO GAMES",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/3513350/Wuthering_Waves/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/4d2c68f31868cb6466955456760d60b81b735073/capsule_sm_120.jpg?t=1756342405"
+    },
+    {
+        "Title": "Borderlands 4",
+        "Release Date": "N/A",
+        "Genre": "N/A",
+        "Price": "฿1,790.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1285190/Borderlands_4/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/7f4b1a9cbe01d19fdcbf10ef5dce492098ef0ba8/capsule_sm_120.jpg?t=1758043706"
+    },
+    {
+        "Title": "Umamusume: Pretty Derby",
+        "Release Date": "24 Jun, 2025",
+        "Genre": "Simulation, Sports, Free To Play, Cygames, Inc., Cygames, Inc.",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/3224770/Umamusume_Pretty_Derby/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224770/8ec1b9ecbdf9af10a1c21aaf1b2a2f3be58bf097/capsule_sm_120.jpg?t=1756204438"
+    },
+    {
+        "Title": "Dying Light: The Beast",
+        "Release Date": "18 Sep, 2025",
+        "Genre": "Action, Adventure, RPG, Techland, Techland, Dying Light",
+        "Price": "฿1,799.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/3008130/Dying_Light_The_Beast/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/33419d86d767352ed38036de7d17212c71f0357d/capsule_sm_120.jpg?t=1758023177"
+    },
+    {
+        "Title": "EA SPORTS FC™ 26",
+        "Release Date": "25 Sep, 2025",
+        "Genre": "Simulation, Sports, EA Canada, Electronic Arts, EA SPORTS FC™",
+        "Price": "฿1,999.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/3405690/EA_SPORTS_FC_26/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405690/abca0fd9695521a046d407327d82f808162315f7/capsule_sm_120.jpg?t=1757323434"
+    },
+    {
+        "Title": "Apex Legends™",
+        "Release Date": "4 Nov, 2020",
+        "Genre": "Action, Adventure, Free To Play, Respawn, Electronic Arts, Apex Legends",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1172470/Apex_Legends/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/c641eb3d157f24f06cc2841f928cc9631f58f6fc/capsule_sm_120.jpg?t=1754578148"
+    },
+    {
+        "Title": "Dead by Daylight",
+        "Release Date": "N/A",
+        "Genre": "N/A",
+        "Price": "฿399.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/381210/Dead_by_Daylight/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/capsule_sm_120.jpg?t=1753818200"
+    },
+    {
+        "Title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
+        "Release Date": "5 Aug, 2025",
+        "Genre": "Action, Adventure, CyberConnect2, SEGA, Demon Slayer -Kimetsu no Yaiba-",
+        "Price": "฿1,342.50",
+        "Discount": "25%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2928600/Demon_Slayer_Kimetsu_no_Yaiba_The_Hinokami_Chronicles_2/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2928600/b50db5f9f322a8b4d99e0f524e7e9f99b06f0a44/capsule_sm_120.jpg?t=1755677388"
+    },
+    {
+        "Title": "Overwatch® 2",
+        "Release Date": "10 Aug, 2023",
+        "Genre": "Action, Free To Play, Blizzard Entertainment, Inc., Blizzard Entertainment, Inc., Overwatch",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2357570/Overwatch_2/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/52bfe0127cb49dcff6963c8dffb01346d86618c4/capsule_sm_120_alt_assets_16.jpg?t=1757964658"
+    },
+    {
+        "Title": "Assassin’s Creed Shadows",
+        "Release Date": "19 Mar, 2025",
+        "Genre": "Action, Adventure, RPG, Ubisoft Quebec, Ubisoft Belgrade, Ubisoft Bordeaux, Ubisoft Bucharest & Craiova, Ubisoft Chengdu, Ubisoft Montpellier, Ubisoft Montreal, Ubisoft Osaka, Ubisoft Philippines, Ubisoft Shanghai, Ubisoft Singapore, Ubisoft Sofia, Ubisoft Ukraine, Ubisoft, Assassin’s Creed",
+        "Price": "฿1,199.40",
+        "Discount": "40%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/3159330/Assassins_Creed_Shadows/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/415c4d0cfe16c8e45d0e1d6d7e43bdfacae63370/capsule_sm_120_alt_assets_0.jpg?t=1758041833"
+    },
+    {
+        "Title": "Arena Breakout: Infinite",
+        "Release Date": "15 Sep, 2025",
+        "Genre": "Action, Adventure, Massively Multiplayer, RPG, Strategy, Free To Play, Morefun Studios, Morefun Studios",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2073620/Arena_Breakout_Infinite/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073620/bcc433cabe7e2106ba17c2274095a0103a878cd7/capsule_sm_120.jpg?t=1757984263"
+    },
+    {
+        "Title": "The Sims™ 4",
+        "Release Date": "2 Sep, 2014",
+        "Genre": "Adventure, Casual, Simulation, Free To Play, Maxis, Electronic Arts, The Sims™",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1222670/The_Sims_4/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/capsule_sm_120.jpg?t=1757964647"
+    },
+    {
+        "Title": "No, I'm not a Human",
+        "Release Date": "15 Sep, 2025",
+        "Genre": "Indie, Simulation, Trioskaz, CRITICAL REFLEX, CRITICAL REFLEX",
+        "Price": "฿283.50",
+        "Discount": "10%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/3180070/No_Im_not_a_Human/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/a0296bed6a8cc9d5effb1d1eebf55525b695bad7/capsule_sm_120.jpg?t=1758037434"
+    },
+    {
+        "Title": "PEAK",
+        "Release Date": "16 Jun, 2025",
+        "Genre": "Action, Adventure, Indie, Team PEAK, Aggro Crab, Landfall",
+        "Price": "฿159.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/3527290/PEAK/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/1844964d7a353e50eb3cc979ea922729d8c1b0ad/capsule_sm_120.jpg?t=1757111056"
+    },
+    {
+        "Title": "Black Desert",
+        "Release Date": "5 Sep, 2023",
+        "Genre": "Action, Adventure, Massively Multiplayer, RPG, Strategy, Pearl Abyss, Pearl Abyss",
+        "Price": "฿200.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/582660/Black_Desert/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582660/251501d00242f8d836446340c9021aa5f458bcd4/capsule_sm_120.jpg?t=1757960439"
+    },
+    {
+        "Title": "Football Manager 26",
+        "Release Date": "4 Nov, 2025",
+        "Genre": "Simulation, Sports, Strategy, Sports Interactive, SEGA, Football Manager",
+        "Price": "฿1,611.00",
+        "Discount": "10%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/3551340/Football_Manager_26/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3551340/89a157ed8100b4c8fa49de9fda0b3a83aece1f5e/capsule_sm_120.jpg?t=1757597000"
+    },
+    {
+        "Title": "Delta Force",
+        "Release Date": "4 Dec, 2024",
+        "Genre": "Action, Adventure, Massively Multiplayer, Free To Play, Team Jade, TiMi Studio Group",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2507950/Delta_Force/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/a4ab3a3985461f1bbf8fd0370c05acc540d994f7/capsule_sm_120.jpg?t=1754656266"
+    },
+    {
+        "Title": "SILENT HILL f",
+        "Release Date": "N/A",
+        "Genre": "N/A",
+        "Price": "฿2,113.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2947440/SILENT_HILL_f/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/0059b56f4400fe95555b8145d5f8f05b160a54e5/capsule_sm_120.jpg?t=1755688274"
+    },
+    {
+        "Title": "Hollow Knight",
+        "Release Date": "24 Feb, 2017",
+        "Genre": "Action, Adventure, Indie, Team Cherry, Team Cherry, Hollow Knight",
+        "Price": "฿315.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/367520/Hollow_Knight/?snr=1_7_7_7000_150_1",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/capsule_sm_120.jpg?t=1695270428"
+    },
+    {
+        "Title": "HELLDIVERS™ 2",
+        "Release Date": "N/A",
+        "Genre": "N/A",
+        "Price": "฿1,290.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/553850/HELLDIVERS_2/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/3dfb18846a0d2db277c70d5a9e1ecb98e74668b8/capsule_sm_120.jpg?t=1757033568"
+    },
+    {
+        "Title": "NBA 2K26",
+        "Release Date": "4 Sep, 2025",
+        "Genre": "Sports, Visual Concepts, 2K, NBA 2K",
+        "Price": "฿1,790.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/3472040/NBA_2K26/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472040/356867a38f3bfef003b091766c4eebcf1f994df6/capsule_sm_120.jpg?t=1757351541"
+    },
+    {
+        "Title": "Once Human",
+        "Release Date": "9 Jul, 2024",
+        "Genre": "Action, Adventure, RPG, Simulation, Strategy, Free To Play, Starry Studio, Starry Studio",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2139460/Once_Human/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/52d881d5396c021251ddd12fb579ed255b5abf83/capsule_sm_120.jpg?t=1756869470"
+    },
+    {
+        "Title": "Arma 3",
+        "Release Date": "12 Sep, 2013",
+        "Genre": "Action, Simulation, Strategy, Bohemia Interactive, Bohemia Interactive, Arma Franchise",
+        "Price": "฿79.90",
+        "Discount": "90%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/107410/Arma_3/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107410/capsule_sm_120.jpg?t=1757933485"
+    },
+    {
+        "Title": "STORY OF SEASONS: Grand Bazaar",
+        "Release Date": "27 Aug, 2025",
+        "Genre": "Casual, Simulation, Marvelous Inc., XSEED Games, Marvelous USA, Inc., Marvelous Europe, Story of Seasons",
+        "Price": "฿1,280.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2508780/STORY_OF_SEASONS_Grand_Bazaar/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508780/ded21dd6f7015bb5916acc4d53d6718cd602d9ec/capsule_sm_120.jpg?t=1757088642"
+    },
+    {
+        "Title": "Battlefield™ 6",
+        "Release Date": "10 Oct, 2025",
+        "Genre": "Action, Battlefield Studios, Electronic Arts, BATTLEFIELD",
+        "Price": "฿1,999.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2807960/Battlefield_6/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/6b9c615389a493dc89bbb51eec1f91d32c2562f0/capsule_sm_120.jpg?t=1756483489"
+    },
+    {
+        "Title": "Digimon Story Time Stranger",
+        "Release Date": "2 Oct, 2025",
+        "Genre": "RPG, Media.Vision Inc., Bandai Namco Entertainment Inc., Bandai Namco Entertainment",
+        "Price": "฿1,790.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1984270/Digimon_Story_Time_Stranger/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/150fc2146dfdaf16243b81bd82bcc4ebc059113b/capsule_sm_120.jpg?t=1757541713"
+    },
+    {
+        "Title": "Warframe",
+        "Release Date": "N/A",
+        "Genre": "N/A",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/230410/Warframe/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/32cfd7990963771dfe7d3a9f6990b1bbc7bcf3f8/capsule_sm_120.jpg?t=1756852217"
+    },
+    {
+        "Title": "Voyagers of Nera",
+        "Release Date": "16 Sep, 2025",
+        "Genre": "Action, Adventure, Indie, RPG, Early Access, Treehouse Games, Treehouse Games",
+        "Price": "฿472.00",
+        "Discount": "20%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2686630/Voyagers_of_Nera/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686630/90908cb2383da89fe8eafba9f246e14189b6139d/capsule_sm_120.jpg?t=1758078961"
+    },
+    {
+        "Title": "DYNASTY WARRIORS: ORIGINS",
+        "Release Date": "16 Jan, 2025",
+        "Genre": "Action, RPG, Strategy, KOEI TECMO GAMES CO., LTD., KOEI TECMO GAMES CO., LTD., KOEI TECMO GAMES CO., LTD.",
+        "Price": "฿1,575.00",
+        "Discount": "25%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2384580/DYNASTY_WARRIORS_ORIGINS/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2384580/1b59148462997497dd63c7915637a4396cff4838/capsule_sm_120.jpg?t=1757578255"
+    },
+    {
+        "Title": "Palworld",
+        "Release Date": "18 Jan, 2024",
+        "Genre": "Action, Adventure, Indie, RPG, Early Access, Pocketpair, Pocketpair",
+        "Price": "฿442.50",
+        "Discount": "25%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1623730/Palworld/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/4f823e476ad290ad4f19763e7d800723df422dfa/capsule_sm_120.jpg?t=1753943334"
+    },
+    {
+        "Title": "SurrounDead",
+        "Release Date": "24 Jun, 2022",
+        "Genre": "Action, Adventure, Indie, RPG, Early Access, Zurvivor, PlaySurrounDead",
+        "Price": "฿259.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1645820/SurrounDead/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1645820/capsule_sm_120.jpg?t=1758056393"
+    },
+    {
+        "Title": "Shape of Dreams",
+        "Release Date": "10 Sep, 2025",
+        "Genre": "Action, Adventure, Indie, RPG, Lizard Smoothie, NEOWIZ, NEOWIZ",
+        "Price": "฿396.00",
+        "Discount": "20%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2444750/Shape_of_Dreams/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2444750/02d7e564acfe5b703574a504858f5fe4019c2b92/capsule_sm_120.jpg?t=1757559763"
+    },
+    {
+        "Title": "War Thunder",
+        "Release Date": "15 Aug, 2013",
+        "Genre": "Action, Massively Multiplayer, Simulation, Free To Play, Gaijin Entertainment, Gaijin Network Ltd",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/236390/War_Thunder/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/d6eec132c5925402220faece0a4a83131332852f/capsule_sm_120.jpg?t=1756824022"
+    },
+    {
+        "Title": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
+        "Release Date": "16 Nov, 2023",
+        "Genre": "Action, Adventure, CyberConnect2 Co., Ltd., Bandai Namco Entertainment, BANDAI NAMCO Entertainment",
+        "Price": "฿716.00",
+        "Discount": "60%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1020790/NARUTO_X_BORUTO_Ultimate_Ninja_STORM_CONNECTIONS/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1020790/capsule_sm_120.jpg?t=1727301927"
+    },
+    {
+        "Title": "Far Cry® 5",
+        "Release Date": "26 Mar, 2018",
+        "Genre": "Action, Adventure, Ubisoft Montreal, Red Storm, Ubisoft Shanghai, Ubisoft Toronto, Ubisoft Kiev, Ubisoft, Far Cry",
+        "Price": "฿240.00",
+        "Discount": "85%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/552520/Far_Cry_5/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552520/capsule_sm_120.jpg?t=1752169440"
+    },
+    {
+        "Title": "Human Fall Flat",
+        "Release Date": "22 Jul, 2016",
+        "Genre": "Adventure, Casual, Indie, Simulation, No Brakes Games, Curve Games, Curve Games",
+        "Price": "฿94.50",
+        "Discount": "70%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/477160/Human_Fall_Flat/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/3fa88910e2e047fae41ca22c107265905bc98b22/capsule_sm_120_alt_assets_26.jpg?t=1757951964"
+    },
+    {
+        "Title": "Little Witch in the Woods",
+        "Release Date": "14 Sep, 2025",
+        "Genre": "Adventure, Casual, Indie, RPG, Simulation, SUNNY SIDE UP, SUNNY SIDE UP",
+        "Price": "฿224.10",
+        "Discount": "10%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1594940/Little_Witch_in_the_Woods/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594940/96bbc589ea4dedae38567caf69275ea9913794f3/capsule_sm_120.jpg?t=1758071918"
+    },
+    {
+        "Title": "eFootball™",
+        "Release Date": "29 Sep, 2021",
+        "Genre": "Simulation, Sports, Free To Play, KONAMI, KONAMI",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1665460/eFootball/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665460/32e6faeb8844e658d09a09f02656fd40392e05dc/capsule_sm_120.jpg?t=1757640725"
+    },
+    {
+        "Title": "Kings Call",
+        "Release Date": "25 Dec, 2023",
+        "Genre": "Massively Multiplayer, RPG, Strategy, X Star Game Limited, X Star Game Limited",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2674290/Kings_Call/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2674290/capsule_sm_120.jpg?t=1750666208"
+    },
+    {
+        "Title": "GrandChase",
+        "Release Date": "27 Jul, 2021",
+        "Genre": "Action, Casual, Free To Play, KOG, KOG",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/985810/GrandChase/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/985810/96d3ea9777ba633acf6c8426d2081fdb751db193/capsule_sm_120.jpg?t=1757488936"
+    },
+    {
+        "Title": "HITMAN World of Assassination",
+        "Release Date": "N/A",
+        "Genre": "N/A",
+        "Price": "฿118.00",
+        "Discount": "80%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1659040/HITMAN_World_of_Assassination/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/capsule_sm_120.jpg?t=1757619125"
+    },
+    {
+        "Title": "Squad",
+        "Release Date": "23 Sep, 2020",
+        "Genre": "Action, Indie, Massively Multiplayer, Strategy, Offworld, Offworld, Offworld",
+        "Price": "฿359.60",
+        "Discount": "60%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/393380/Squad/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/e069cbeca98b633002e2d2202b4cc4ae58138549/capsule_sm_120.jpg?t=1757434519"
+    },
+    {
+        "Title": "It Takes Two Friend's Pass",
+        "Release Date": "25 May, 2021",
+        "Genre": "Action, Adventure, Indie, Hazelight Studio, Electronic Arts, EA Originals",
+        "Price": "N/A",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2995920/It_Takes_Two_Friends_Pass/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2995920/capsule_sm_120.jpg?t=1733241802"
+    },
+    {
+        "Title": "Town to City",
+        "Release Date": "16 Sep, 2025",
+        "Genre": "Indie, Simulation, Strategy, Early Access, Galaxy Grove, Kwalee, Kwalee",
+        "Price": "฿445.50",
+        "Discount": "10%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/3115220/Town_to_City/?snr=1_7_7_7000_150_2",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115220/afb81e9e9cd4cc5d942d9b50e3f4d99b541bca84/capsule_sm_120.jpg?t=1758055110"
+    },
+    {
+        "Title": "Hero's Adventure: Road to Passion",
+        "Release Date": "15 Nov, 2023",
+        "Genre": "Adventure, Indie, RPG, Simulation, 半瓶醋工作室（Half Amateur Studio）, XD",
+        "Price": "฿221.40",
+        "Discount": "40%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1948980/Heros_Adventure_Road_to_Passion/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1948980/a716d99d5433f39ca310ec0c31b941c4d8e91bb3/capsule_sm_120.jpg?t=1758005641"
+    },
+    {
+        "Title": "Black Myth: Wukong",
+        "Release Date": "N/A",
+        "Genre": "N/A",
+        "Price": "฿1,799.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2358720/Black_Myth_Wukong/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/b7f722ddd5e23503f598586aa3700dd4d827bb2d/capsule_sm_120.jpg?t=1749182199"
+    },
+    {
+        "Title": "War Robots",
+        "Release Date": "5 Apr, 2018",
+        "Genre": "Action, Free To Play, MY.GAMES, MY.GAMES",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/767560/War_Robots/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/767560/84c2908ff77748d5be8ab7ded9a02427845c2fdf/capsule_sm_120.jpg?t=1758012875"
+    },
+    {
+        "Title": "Keep Digging",
+        "Release Date": "11 Sep, 2025",
+        "Genre": "Adventure, Casual, Indie, Simulation, Wild Dog, Wild Dog",
+        "Price": "฿103.50",
+        "Discount": "10%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/3585800/Keep_Digging/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585800/fdd84b50e0312b267aaa6e96e08fe3da5ce619bb/capsule_sm_120.jpg?t=1757581771"
+    },
+    {
+        "Title": "The Outlast Trials",
+        "Release Date": "5 Mar, 2024",
+        "Genre": "Action, Adventure, Indie, Red Barrels, Red Barrels, Outlast",
+        "Price": "฿719.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1304930/The_Outlast_Trials/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/b21000fb4299cb0ae742726a2955aeaa430def2c/capsule_sm_120.jpg?t=1752587987"
+    },
+    {
+        "Title": "Need for Speed™ Heat",
+        "Release Date": "8 Nov, 2019",
+        "Genre": "Action, Adventure, Racing, Sports, Ghost Games, Electronic Arts, Need for Speed",
+        "Price": "฿151.92",
+        "Discount": "92%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1222680/Need_for_Speed_Heat/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222680/capsule_sm_120.jpg?t=1716831270"
+    },
+    {
+        "Title": "Stardew Valley",
+        "Release Date": "26 Feb, 2016",
+        "Genre": "Indie, RPG, Simulation, ConcernedApe, ConcernedApe",
+        "Price": "฿315.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/413150/Stardew_Valley/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/capsule_sm_120.jpg?t=1754692865"
+    },
+    {
+        "Title": "ELDEN RING",
+        "Release Date": "N/A",
+        "Genre": "N/A",
+        "Price": "฿1,790.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1245620/ELDEN_RING/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_sm_120.jpg?t=1748630546"
+    },
+    {
+        "Title": "Cardfight!! Vanguard Dear Days 2",
+        "Release Date": "29 Jan, 2025",
+        "Genre": "RPG, Strategy, FURYU Corporation, LANCARSE Ltd., Bushiroad Inc.",
+        "Price": "฿1,260.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2457540/Cardfight_Vanguard_Dear_Days_2/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2457540/9d459e0502420976fcc01f51b9a4fb053ec8b81b/capsule_sm_120.jpg?t=1738198582"
+    },
+    {
+        "Title": "theHunter: Call of the Wild™",
+        "Release Date": "16 Feb, 2017",
+        "Genre": "Adventure, Simulation, Sports, Expansive Worlds, Avalanche Studios",
+        "Price": "฿100.00",
+        "Discount": "75%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/518790/theHunter_Call_of_the_Wild/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/75c39417affb1b07b1d6bb84d15b1a4aea57b497/capsule_sm_120_alt_assets_18.jpg?t=1756737987"
+    },
+    {
+        "Title": "Waterpark Simulator",
+        "Release Date": "22 Aug, 2025",
+        "Genre": "Casual, Indie, Simulation, Early Access, CayPlay, CayPlay",
+        "Price": "฿180.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/3293260/Waterpark_Simulator/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3293260/f3020df74fee8f127301c99ed41e23b9834b8654/capsule_sm_120.jpg?t=1755959376"
+    },
+    {
+        "Title": "WWE 2K25",
+        "Release Date": "13 Mar, 2025",
+        "Genre": "Simulation, Sports, Visual Concepts, 2K, WWE 2K",
+        "Price": "฿795.00",
+        "Discount": "50%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2878960/WWE_2K25/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2878960/e982af853388882a4a7c527d79a96c0f2e8b19cb/capsule_sm_120.jpg?t=1753986767"
+    },
+    {
+        "Title": "It Takes Two",
+        "Release Date": "25 Mar, 2021",
+        "Genre": "Action, Adventure, Hazelight Studios, Electronic Arts, EA Originals",
+        "Price": "฿274.75",
+        "Discount": "75%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1426210/It_Takes_Two/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_sm_120.jpg?t=1749142249"
+    },
+    {
+        "Title": "Rise of the Ronin",
+        "Release Date": "N/A",
+        "Genre": "N/A",
+        "Price": "฿1,050.00",
+        "Discount": "30%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1340990/Rise_of_the_Ronin/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340990/989dd7c46504dcf51e15e86e29c385c94be3d757/capsule_sm_120.jpg?t=1757650773"
+    },
+    {
+        "Title": "Overcooked! 2",
+        "Release Date": "7 Aug, 2018",
+        "Genre": "Action, Casual, Indie, Ghost Town Games Ltd., Team17, Team17, Team17 Digital, Overcooked!",
+        "Price": "฿172.99",
+        "Discount": "80%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/728880/Overcooked_2/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/capsule_sm_120.jpg?t=1750087027"
+    },
+    {
+        "Title": "Venus Vacation PRISM - DEAD OR ALIVE Xtreme -",
+        "Release Date": "26 Mar, 2025",
+        "Genre": "Adventure, Casual, KOEI TECMO GAMES CO., LTD., KOEI TECMO GAMES CO., LTD., KOEI TECMO GAMES CO., LTD.",
+        "Price": "฿1,155.00",
+        "Discount": "30%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/3155730/Venus_Vacation_PRISM__DEAD_OR_ALIVE_Xtreme/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3155730/18db0f9eeef8c5cdfdecd6726027d9cb98aa077a/capsule_sm_120.jpg?t=1757650877"
+    },
+    {
+        "Title": "Door Kickers 2: Task Force North",
+        "Release Date": "10 Feb, 2025",
+        "Genre": "Action, Indie, Simulation, Strategy, KillHouse Games, KillHouse Games, Door Kickers",
+        "Price": "฿346.50",
+        "Discount": "30%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1239080/Door_Kickers_2_Task_Force_North/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1239080/d58abe49d61250d817e0387dd9868df4bf8f1a61/capsule_sm_120.jpg?t=1757581897"
+    },
+    {
+        "Title": "Rust",
+        "Release Date": "8 Feb, 2018",
+        "Genre": "Action, Adventure, Indie, Massively Multiplayer, RPG, Facepunch Studios, Facepunch Studios",
+        "Price": "฿799.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/252490/Rust/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/21aac0b6e20e1ba12f635e7deb730e32a51afbd5/capsule_sm_120.jpg?t=1747389753"
+    },
+    {
+        "Title": "Arma Reforger",
+        "Release Date": "N/A",
+        "Genre": "N/A",
+        "Price": "฿824.25",
+        "Discount": "25%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1874880/Arma_Reforger/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874880/capsule_sm_120.jpg?t=1748872662"
+    },
+    {
+        "Title": "Dune: Awakening",
+        "Release Date": "N/A",
+        "Genre": "N/A",
+        "Price": "฿1,039.20",
+        "Discount": "20%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1172710/Dune_Awakening/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/df8d4cbf6a55d1a7bb418dfd2533cadba84410dd/capsule_sm_120_alt_assets_4.jpg?t=1757949148"
+    },
+    {
+        "Title": "Wallpaper Engine",
+        "Release Date": "16 Nov, 2018",
+        "Genre": "Casual, Indie, Animation & Modeling, Design & Illustration, Photo Editing, Utilities, Wallpaper Engine Team, Wallpaper Engine Team",
+        "Price": "฿115.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/431960/Wallpaper_Engine/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/capsule_sm_120.jpg?t=1739211362"
+    },
+    {
+        "Title": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+        "Release Date": "30 Sep, 2025",
+        "Genre": "RPG, Strategy, Square Enix, Square Enix, FINAL FANTASY",
+        "Price": "฿1,691.00",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/1004640/FINAL_FANTASY_TACTICS__The_Ivalice_Chronicles/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004640/a96ee7784d0db1581998c94cb23c22a96c90b8d3/capsule_sm_120.jpg?t=1758072742"
+    },
+    {
+        "Title": "Marvel Rivals",
+        "Release Date": "5 Dec, 2024",
+        "Genre": "Action, Free To Play, NetEase Games, NetEase Games",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/2767030/Marvel_Rivals/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f77a7018444fbf8bd96dd79de42b4f5d6603d236/capsule_sm_120.jpg?t=1757941202"
+    },
+    {
+        "Title": "Dying Light 2 Stay Human: Reloaded Edition",
+        "Release Date": "3 Feb, 2022",
+        "Genre": "Action, Adventure, RPG, Techland, Techland, Dying Light",
+        "Price": "฿730.95",
+        "Discount": "67%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human_Reloaded_Edition/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/e67370be55f518fbfb3dd41a6718e06ddcded4d2/capsule_sm_120.jpg?t=1755623287"
+    },
+    {
+        "Title": "Tom Clancy's Rainbow Six® Siege X",
+        "Release Date": "1 Dec, 2015",
+        "Genre": "Action, Free To Play, Ubisoft Montreal, Ubisoft, Rainbow 6 Franchise",
+        "Price": "Free",
+        "Discount": "0%",
+        "Players": "N/A",
+        "URL": "https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege_X/?snr=1_7_7_7000_150_3",
+        "Image_URL": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/c203cdcf8dffa368313ec2ef119f73a39f0ee3a9/capsule_sm_120_alt_assets_14.jpg?t=1757692841"
+    }
+]

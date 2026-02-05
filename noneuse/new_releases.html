@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>New Releases</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f1f1;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .controls {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .controls button {
+      padding: 10px 16px;
+      margin: 0 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      background-color: #007bff;
+      color: white;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .controls button:hover {
+      background-color: #0056b3;
+    }
+
+    .highlight {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+
+    .highlight .game-card {
+      transform: scale(1.05);
+      border: 3px solid gold;
+    }
+
+    .carousel-wrapper {
+      overflow: hidden;
+      position: relative;
+    }
+
+    .carousel {
+      display: flex;
+      gap: 20px;
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .game-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      flex: 0 0 auto;
+      width: 180px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .game-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .game-title {
+      font-size: 16px;
+      font-weight: bold;
+      margin: 10px 0 5px;
+    }
+
+    .score-box {
+      font-weight: bold;
+      color: white;
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 5px;
+      margin-bottom: 5px;
+    }
+
+    .score-good { background-color: #4CAF50; }
+    .score-mixed { background-color: #FFC107; }
+    .score-bad { background-color: #F44336; }
+
+    .desc {
+      font-size: 13px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <h1>Top 10 Metacritic Games</h1>
+  <div class="controls">
+    <button onclick="scrollCarousel(-1)">&#8592; Prev</button>
+    <button onclick="window.location.href='index.html'">Show All</button>
+    <button onclick="scrollCarousel(1)">Next &#8594;</button>
+  </div>
+
+  <div class="carousel-wrapper">
+    <div class="carousel" id="carousel"></div>
+  </div>
+
+  <script>
+    let scrollIndex = 0;
+    const cardWidth = 200;
+    const maxVisible = 5;
+
+    function scrollCarousel(direction) {
+      const carousel = document.getElementById("carousel");
+      const maxScroll = carousel.children.length - maxVisible;
+      scrollIndex += direction;
+      if (scrollIndex < 0) scrollIndex = 0;
+      if (scrollIndex > maxScroll) scrollIndex = maxScroll;
+      carousel.style.transform = `translateX(-${scrollIndex * cardWidth}px)`;
+    }
+
+    fetch('./output/metacritic_pc_games.json')
+      .then(res => res.json())
+      .then(metaData => {
+        const top10 = [...metaData]
+          .filter(g => !isNaN(parseInt(g.Score)))
+          .sort((a, b) => parseInt(b.Score) - parseInt(a.Score))
+          .slice(0, 10);
+
+        const container = document.getElementById("carousel");
+        top10.forEach(game => {
+          const folder = game.Title.replaceAll(" ", "_").replaceAll(":", "").replaceAll("'", "");
+          const imgPath = `meta_images/${folder}/000001.jpg`;
+          const score = parseInt(game.Score);
+
+          let scoreClass = 'score-good';
+          if (score < 60) scoreClass = 'score-bad';
+          else if (score < 75) scoreClass = 'score-mixed';
+
+          const desc = score >= 90 ? 'Universal Acclaim'
+                      : score >= 75 ? 'Generally Favorable'
+                      : score >= 60 ? 'Mixed or Average'
+                      : 'Generally Unfavorable';
+
+          const div = document.createElement("div");
+          div.className = "game-card";
+          div.innerHTML = `
+            <img src="${imgPath}" onerror="this.src='https://via.placeholder.com/180x180?text=No+Image'">
+            <div class="game-title">${game.Title}</div>
+            <div class="score-box ${scoreClass}">${game.Score}</div>
+            <div class="desc">${desc}</div>
+          `;
+          container.appendChild(div);
+        });
+      });
+  </script>
+</body>
+</html>
